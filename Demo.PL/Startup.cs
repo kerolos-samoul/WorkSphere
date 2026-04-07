@@ -6,7 +6,6 @@ using Demo.DAL.Models;
 using Demo.PL.Helper;
 using Demo.PL.Services;
 using Demo.PL.Settings;
-using Microsoft.AspNetCore.Authentication.Google;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.HttpsPolicy;
@@ -79,21 +78,6 @@ namespace Demo.PL
             //Twilio
             services.Configure<TwilioSettings>(Configuration.GetSection("Twilio"));
             services.AddTransient<ISmsService, SmsService>();
-
-
-            //External Login with gogle
-            services.AddAuthentication(O =>
-            {
-                O.DefaultAuthenticateScheme = GoogleDefaults.AuthenticationScheme;
-                O.DefaultChallengeScheme = GoogleDefaults.AuthenticationScheme;
-            }).AddGoogle(O =>
-            {
-                IConfiguration GoogleAuthSection = Configuration.GetSection("Authentication:Google");
-                O.ClientId = GoogleAuthSection["ClientId"];
-                O.ClientSecret = GoogleAuthSection["ClientSecret"];
-
-            });
-
 
         }
 

@@ -1,5 +1,11 @@
 # Demo MVC G03 Solution
 
+## Project Links
+
+- Repository: `https://github.com/kerolos-samoul/WorkSphere`
+- Server (Production): `http://work-sphere.runasp.net/`
+- Sign Up Page (for testing): `http://work-sphere.runasp.net/Account/SignUp`
+
 ASP.NET Core MVC application targeting `.NET 5` with layered architecture:
 
 - `Demo.PL`: Presentation layer (MVC)
@@ -58,6 +64,12 @@ dotnet run --project Demo.PL
 ```
 
 Then open the URL shown in terminal.
+
+Run on a specific local URL:
+
+```bash
+dotnet run --project Demo.PL --urls "https://localhost:5001;http://localhost:5000"
+```
 
 ## Common Commands
 
