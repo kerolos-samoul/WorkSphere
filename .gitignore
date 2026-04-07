@@ -361,3 +361,19 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# =========================
+# Security / local secrets
+# =========================
+.env
+.env.*
+
+# Keep appsettings.json as a safe template in git,
+# ignore local override files that may contain secrets
+appsettings.Development.json
+appsettings.Local.json
+Demo.PL/appsettings.Development.json
+Demo.PL/appsettings.Local.json
+
+# .NET User Secrets (local machine files)
+secrets.json
