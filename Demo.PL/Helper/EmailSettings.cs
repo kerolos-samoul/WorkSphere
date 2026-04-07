@@ -16,14 +16,7 @@ namespace Demo.PL.Helper
         {
             _options=options.Value;
         }
-        ///public static void SendEmail(Email email)
-        ///{
-        ///	// Mail server : gmail
-        ///	var client = new SmtpClient("smtp.gmail.com", 587);
-        ///	client.EnableSsl = true;
-        ///	client.Credentials = new NetworkCredential("REMOVED_MAIL", "REMOVED_MAIL_PASSWORD");
-        ///	client.Send("REMOVED_MAIL", email.Recipients, email.Subject, email.Body);
-        ///}
+
         public void SendMail(Email email)
         {
             var mail = new MimeMessage
